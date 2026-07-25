@@ -23,7 +23,7 @@ Before running the app, install these tools and make sure they are available in 
 1. `yt-dlp`
 2. `ffmpeg`
 
-### Windows install example
+### Windows install 
 
 ```powershell
 pip install yt-dlp
@@ -57,8 +57,3 @@ When the app starts:
 - MP4 with merged audio requires `ffmpeg`.
 - Without `ffmpeg`, yt-dlp can download the streams separately, but it cannot combine them into a single playable MP4 with audio.
 - The output filename will use the video title automatically.
-
-## Project files
-
-- `main.cpp` — C++ downloader logic
-- `README.md` — project documentation
